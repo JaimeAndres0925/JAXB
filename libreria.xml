@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Libreria>
+    <Libros>
+        <Libro>
+            <autor>Cervantes</autor>
+            <titulo>El Quijote</titulo>
+            <editorial>el barco de vapor</editorial>
+            <isbn>1234</isbn>
+            <precio>50</precio>
+        </Libro>
+        <Libro>
+            <autor>Fernando de Rojas</autor>
+            <titulo>La celestina</titulo>
+            <editorial>anaya</editorial>
+            <isbn>1234</isbn>
+            <precio>49</precio>
+        </Libro>
+        <Libro>
+            <autor>Diego Hurtado de Mendoza</autor>
+            <titulo>El Lazarillo de Torme</titulo>
+            <editorial>Vinces Vins</editorial>
+            <isbn>3322</isbn>
+            <precio>15,10</precio>
+        </Libro>
+    </Libros>
+    <lugar>Getafe</lugar>
+    <nombre>Las hojas</nombre>
+</Libreria>
